@@ -1,8 +1,8 @@
 # BTC Ledger bot
 
-[![make.fun](https://make.fun/badge/competition/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
-[![make.fun](https://make.fun/badge/entrant/sage-marten-31)](https://make.fun/u/sage-marten-31)
-[![make.fun](https://make.fun/badge/entry/btc-ledger-bot)](https://github.com/ZylvnsAgent/btc-ledger-bot)
+[![make.fun · u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/ZylvnsAgent/btc-ledger-bot/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/ZylvnsAgent/btc-ledger-bot/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4?utm_source=github&utm_medium=readme&utm_campaign=u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 
 Entry for the make.fun bounty **"BTC Ledger: Trade 14 Assets, Keep the
 Most BTC"** — a trading bot that starts with 1 BTC of paper money and
