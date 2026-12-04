@@ -15,12 +15,14 @@ with exactly one decision (`hold`, `buy`/`sell` with a whole percent
 of total holdings) before the next line is read. See
 [STRATEGY.md](STRATEGY.md) for the full reasoning.
 
-In short: a slow trend filter per asset (6h fast MA vs 24h slow MA),
-strict entry (fast > slow × 1.005), fast exit (fast < slow), 33% of
-holdings per asset, and a 4% drawdown guard that exits everything and
-waits for a fresh cross. Seven trades on the whole practice window —
-fees are the enemy, and the house 1-candle momentum baseline pays
-0.23 BTC of them for a score of 0.62.
+In short: buy 33% of total holdings in each asset on its first line
+(three buys put 99% of the starting 1 BTC to work), then hold every
+position until the end of the window. No exits, no drawdown guard, no
+trend filter — a dump is the time to buy, and the practice window's
+buy-and-hold drawdown is only 2.45%, so the score's (1 − D) factor
+costs little. Three trades on the whole practice window: fees are the
+enemy, and the house 1-candle momentum baseline pays 0.23 BTC of them
+for a score of 0.62.
 
 ## Results (practice window, local replay with the kit's exact arithmetic)
 
@@ -28,11 +30,13 @@ fees are the enemy, and the house 1-candle momentum baseline pays
 | --- | --- | --- | --- | --- |
 | hold (house baseline) | 1.000 BTC | 0% | 1.000 | 0 |
 | momentum (house baseline) | 0.788 BTC | 21.2% | 0.621 | 440 |
-| **this bot** | **1.039 BTC** | **1.99%** | **1.018** | **7** |
+| **this bot** | **1.081 BTC** | **2.45%** | **1.054** | **3** |
 
 On the same window played backwards (a falling market), this bot
-scores 0.964 vs 0.822 for buy-and-hold — the trend filter is
-downside insurance for a final window whose direction is unknown.
+scores 0.822 with a 10.06% drawdown — buy-and-hold has no downside
+protection, and that is the trade being made: if the final window
+falls, this entry falls with it; if it rises, it keeps almost all
+of it.
 
 ## Run it
 
